@@ -1,124 +1,110 @@
+<div align="center">
 
-<p align="center">
-  <h1 align="center">Hi, I'm Adesoji Justina
+# Adesoji Justina Ayomide
 
-<h4 align="center">📊 Data Analyst | Excel | SQL | Power BI
-<p align="center">
-Turning data into insights. Exploring possibilities. Supporting better decisions.
+### Data Analyst | Healthcare & Digital Health | Product & Operational Analytics
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Justina-Ayomide)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/justina-ayomide/)
+<a href="https://github.com/Justina-Ayomide">
+  <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github" alt="GitHub Profile">
+</a>
+<a href="https://www.linkedin.com/in/justina-ayomide">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn">
+</a>
+<a href="https://sites.google.com/view/justina-ayomide-portfolio/home">
+  <img src="https://img.shields.io/badge/Portfolio-Explore-2E8B57?style=for-the-badge" alt="Portfolio">
+</a>
+
+</div>
 
 ---
 
 ## About Me
 
-I'm a Data Analyst with a background in Radiography, interested in using data to uncover insights, understand problems, and support informed decision-making.
+I'm Adesoji Justina Ayomide, a Data Analyst with an academic background in Radiography and an interest in healthcare, digital health and technology.
 
-My journey into data analytics started with an interest in developing a technical skill that complements my academic background while opening opportunities across different industries.
+I use Microsoft Excel, SQL and Power BI to transform raw data into structured information, investigate analytical questions and communicate findings through reports and interactive dashboards. My technical capabilities include data cleaning and preparation, exploratory data analysis, data querying, data modelling, DAX calculations and data visualization. I approach each project with a focus on accuracy, meaningful interpretation and translating findings into practical insights.
 
-I enjoy exploring how data can help organisations understand patterns, improve processes, and make better decisions.
+## Education & Professional Certification
 
-- Working with Excel for data cleaning, analysis, and reporting
-- Using SQL to query and explore datasets
-- Developing dashboards and visual reports with Power BI
-- Exploring analytical problems across healthcare, technology, and business
-- Combining my radiography background with data analytics where relevant
-- Building practical projects to strengthen my analytical skills
+- **Federal University Oye-Ekiti (FUOYE)**  
+  Bachelor of Science (B.Sc.) in Radiography
 
-I believe that good analysis goes beyond working with numbers. It involves asking the right questions, understanding the data, and communicating findings in a meaningful way.
+- **IdealNovate Africa School**  
+  Certified Professional Diploma in Data Analysis  
+  Recognition: Best Graduating Student
 
-## Tech Stack
+## Technical Stack & Tools
 
-
-### Data Analytics Tools
-<p align="center">
-  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" />
+<p>
+  <img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white" alt="Microsoft Excel">
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL">
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI">
+  <img src="https://img.shields.io/badge/Power_Query-217346?style=for-the-badge" alt="Power Query">
 </p>
 
-**Areas of Interest**
+### Data Skills
 
 - Data Cleaning and Preparation
 - Exploratory Data Analysis
-- Data Visualization and Reporting
-- Business Intelligence
-- Data-Driven Decision-Making
-- Process and Performance Analysis
-- Digital Health and Healthcare Analytics
-- Technology and Product Analytics
+- SQL Queries and Data Aggregation
+- Relational Data and JOIN Operations
+- Power Query
+- Data Modelling
+- DAX Measures
+- Interactive Dashboard Development
+- Data Visualisation and Reporting
 
-## Featured Projects
+## AI & Productivity
 
-My portfolio showcases practical applications of data analytics, from exploring datasets to developing insights and visual reports.
+<p>
+  <img src="https://img.shields.io/badge/ChatGPT-412991?style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT">
+  <img src="https://img.shields.io/badge/Prompt_Engineering-555555?style=for-the-badge" alt="Prompt Engineering">
+</p>
 
-### 1. Data Analytics Projects
+- Prompt Engineering
+- Generative AI
+- AI-assisted Research
+- AI-assisted Analytical Workflows
+- Artificial Intelligence in Healthcare
 
-I use projects to practise analytical techniques, work with datasets, and demonstrate my approach to solving data-related problems.
+## Areas of Interest
 
-**What I aim to demonstrate:**
+**Healthcare Analytics**
+- Healthcare Analytics
+- Clinical Analytics
 
-- Data cleaning and preparation
-- SQL queries and data exploration
-- Analysis using Excel and other analytical tools
-- Dashboard development and data visualization
-- Communicating findings and recommendations
+**Digital Health & Product Analytics**
+- Digital Health
+- HealthTech
+- Product Analytics
+- Operational Analytics
 
-[Explore my repositories →](https://github.com/Justina-Ayomide?tab=repositories)
+**Emerging Technologies**
+- Artificial Intelligence in Healthcare
 
-### 2. Digital Health & Healthcare Analytics
+## Projects & Repositories
 
-With my background in Radiography, I'm interested in exploring how data can support healthcare workflows, operational efficiency, and informed decisions in digital health.
+Explore my data analytics projects, SQL work, healthcare analytics projects and other repositories.
 
-This is one of my areas of interest, alongside opportunities to apply data analytics in other industries.
-
-### 3. Exploring Data Across Industries
-
-I'm also interested in applying analytical skills to problems in technology, business operations, and other sectors where data can support better decisions.
-
-My goal is to build a portfolio that demonstrates transferable analytical skills rather than limiting my work to one industry.
-
-## Learning & Development
-
-I'm continuously strengthening my technical and analytical skills through practice and project work.
-
-**Current tools:**
-- Excel
-- SQL
-- Power BI
-
-**Areas I'm developing:**
-- Analytical problem-solving
-- Data storytelling and visualization
-- Building practical portfolio projects
-- Translating analysis into useful insights
-
-## Education & Background
-
-- **Radiography** — Academic background
-- **Data Analytics** — Practical learning and project development
-
-
-## 🎓 Certifications & Professional Development
-
-- **Certified Professional Diploma in Data Analysis**
-
-This qualification reflects my professional development in data analysis and my commitment to building practical analytical skills.
-
+<div align="center">
+  <a href="https://github.com/Justina-Ayomide?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore_All_Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore all repositories">
+  </a>
+</div>
 
 ## Let's Connect
 
-I'm open to connecting with data analysts, technology professionals, mentors, recruiters, and others interested in using data to solve real-world problems.
-
-Whether it's discussing projects, sharing knowledge, or exploring opportunities across industries, I'd be happy to connect.
-
-[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/justina-ayomide/)
-[![GitHub](https://img.shields.io/badge/Explore_My_GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Justina-Ayomide)
+- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/justina-ayomide)
+- **GitHub:** [Explore my repositories](https://github.com/Justina-Ayomide)
+- **Portfolio:** [View my portfolio](https://sites.google.com/view/justina-ayomide-portfolio/home)
 
 ---
 
-*Learning continuously. Analysing thoughtfully. Growing through every project.*
+<div align="center">
 
+**Analyse. Innovate. Build. Make an Impact.**
 
----
+Thanks for visiting my profile!
+
+</div>
